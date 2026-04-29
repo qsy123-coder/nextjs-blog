@@ -1,6 +1,7 @@
 import Link from "next/link";
 import React from "react";
 import { buttonVariants } from "../ui/button";
+import { ThemeToggleButton } from "../button/ThemeToggleButton";
 
 const Navbar = () => {
   return (
@@ -23,15 +24,16 @@ const Navbar = () => {
       </div>
 
       <div className="flex items-center gap-2">
-        <Link href="auth/signin" className={buttonVariants()}>
-          Sign in
+        <Link href="/auth/sign-up" className={buttonVariants()}>
+          Sign up
         </Link>
         <Link
-          href="auth/logout"
+          href="/auth/logout"
           className={buttonVariants({ variant: "outline" })}
         >
           Log out
         </Link>
+        <ThemeToggleButton />
       </div>
     </nav>
   );
